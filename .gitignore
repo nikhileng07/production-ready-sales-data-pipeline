@@ -1,0 +1,16 @@
+# Data folders
+data/
+external_producers/
+
+# Spark / Hadoop artifacts
+*.parquet
+*_SUCCESS
+*.crc
+
+# Python
+__pycache__/
+*.pyc
+
+# Airflow runtime
+airflow.db
+logs/
